@@ -1,2 +1,2 @@
-1.10.67
-Furos desmontados = número da situação do carregamento; faltantes contados furo a furo.
+1.10.68
+Exportar furos para o Excel (tabela formatada) e CSV com tipo, situação e situação do carregamento.
