@@ -1,2 +1,2 @@
-1.10.70
-Metragem perfurada sinalizada no croqui (furo perfurado com ponto no centro; sem metragem = não perfurado).
+1.10.71
+Planilha de Medição no modelo Planilha de Perfuração (objetiva × realizada) e novas assinaturas.
