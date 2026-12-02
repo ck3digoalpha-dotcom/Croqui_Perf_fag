@@ -1,2 +1,2 @@
-1.10.75
-Planilha de Medição: opção Monocromático (azul) e 150 furos por folha.
+1.10.76
+Planilha de Medição: cor do relatório e modos Colorido / Monocromático / Preto e branco.
