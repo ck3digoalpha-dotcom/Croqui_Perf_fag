@@ -1,2 +1,2 @@
-1.10.72
-Planilha de Medição: furos carregados/executados/locados no cabeçalho, planilha nunca vazia e novas assinaturas.
+1.10.73
+Planilha de Medição: furo locado em cinza escuro.
