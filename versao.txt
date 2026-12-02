@@ -1,2 +1,2 @@
-1.10.74
-Furos desmontados agora aparece como Furos perfurados ou desmontados.
+1.10.75
+Planilha de Medição: opção Monocromático (azul) e 150 furos por folha.
