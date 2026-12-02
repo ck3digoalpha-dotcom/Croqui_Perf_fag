@@ -1,2 +1,2 @@
-1.10.68
-Exportar furos para o Excel (tabela formatada) e CSV com tipo, situação e situação do carregamento.
+1.10.69
+Importar metragem perfurada do furo (CSV Number; Length).
