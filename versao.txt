@@ -1,2 +1,2 @@
-1.10.69
-Importar metragem perfurada do furo (CSV Number; Length).
+1.10.70
+Metragem perfurada sinalizada no croqui (furo perfurado com ponto no centro; sem metragem = não perfurado).
