@@ -1,2 +1,2 @@
-1.10.76
-Planilha de Medição: cor do relatório e modos Colorido / Monocromático / Preto e branco.
+1.10.77
+Planilha de Medição: modos Azul e Cinza.
