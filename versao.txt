@@ -1,2 +1,2 @@
-1.10.71
-Planilha de Medição no modelo Planilha de Perfuração (objetiva × realizada) e novas assinaturas.
+1.10.72
+Planilha de Medição: furos carregados/executados/locados no cabeçalho, planilha nunca vazia e novas assinaturas.
