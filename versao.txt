@@ -1,2 +1,2 @@
-1.10.79
-Planilha de Medição: o número de furos do cabeçalho acompanha a opção Somente locados.
+1.10.80
+Coordenadas e Medição agora ficam dentro da aba Locação.
