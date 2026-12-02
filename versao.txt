@@ -1,2 +1,2 @@
-1.10.77
-Planilha de Medição: modos Azul e Cinza.
+1.10.78
+Planilha de Medição: cabeçalho FUROS MEDIDOS.
