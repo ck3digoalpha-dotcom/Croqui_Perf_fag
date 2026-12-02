@@ -1,2 +1,2 @@
-1.10.73
-Planilha de Medição: furo locado em cinza escuro.
+1.10.74
+Furos desmontados agora aparece como Furos perfurados ou desmontados.
