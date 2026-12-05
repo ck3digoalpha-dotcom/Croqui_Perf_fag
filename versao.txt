@@ -1,2 +1,2 @@
-1.10.80
-Coordenadas e Medição agora ficam dentro da aba Locação.
+1.10.81
+Metragem perfurada: furos só nos locados (auxiliares) recebem a metragem e a situação
