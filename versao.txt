@@ -1,2 +1,2 @@
-1.10.93
-Corrige erro "Cannot read properties of null (reading get)" no Croqui A3 (incDe) depois de aplicar os Dados do plano.
+1.10.94
+Planilha de Medição: furo perfurado (com metragem) volta para a Planilha Base mesmo que tenha sido excluído dela; ao abrir a liberação a Planilha Base é sincronizada de novo.
