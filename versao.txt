@@ -1,2 +1,2 @@
-1.10.81
-Metragem perfurada: furos só nos locados (auxiliares) recebem a metragem e a situação
+1.10.82
+Nome da liberação aceita sufixo (ex.: LIB0880_P2) sem juntar os números.
