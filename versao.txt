@@ -1,2 +1,2 @@
-1.10.86
-Quantidades: aviso quando Furos previstos foi digitado diferente do arquivo (ex.: somando auxiliares) e botão para voltar ao automático.
+1.10.87
+Croqui de campo e Resumo: total de furos locados inclui os auxiliares (ex.: 240 = 230 previstos + 10 auxiliares).
