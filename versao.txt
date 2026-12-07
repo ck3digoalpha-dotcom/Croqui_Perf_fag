@@ -1,2 +1,2 @@
-1.10.85
-Croqui de campo: o seletor de cores (Cores do projeto / Semáforo / Monocromático) funciona com os pontos iguais ao Croqui A3.
+1.10.86
+Quantidades: aviso quando Furos previstos foi digitado diferente do arquivo (ex.: somando auxiliares) e botão para voltar ao automático.
