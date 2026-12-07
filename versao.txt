@@ -1,2 +1,2 @@
-1.10.88
-Cota da boca: furos sem cota (ex.: adicionados à mão) usam a topografia importada (ou os locados vizinhos); opção de usar a topografia para todos os furos e projetar a metragem planejada.
+1.10.89
+PDF do croqui de campo: só o croqui, + resumo, + planilha de medição, ou + Croqui A3. Na Medição, croqui de campo e resumo viram opções separadas; nome sugerido do PDF com sufixo (lib0880_p2).
