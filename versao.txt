@@ -1,2 +1,2 @@
-1.10.87
-Croqui de campo e Resumo: total de furos locados inclui os auxiliares (ex.: 240 = 230 previstos + 10 auxiliares).
+1.10.88
+Cota da boca: furos sem cota (ex.: adicionados à mão) usam a topografia importada (ou os locados vizinhos); opção de usar a topografia para todos os furos e projetar a metragem planejada.
