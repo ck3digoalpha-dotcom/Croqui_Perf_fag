@@ -1,2 +1,2 @@
-1.10.90
-Previsto teórico (banco plano: furos × (altura do banco + subfuração)): é o "previsto" do rodapé da Planilha de Medição; em Coordenadas aparece ao lado do real pela cota da boca.
+1.10.91
+Importar metragem perfurada: aceita cabeçalho LENGHT (e outros nomes), não marca mais todos como não perfurados; furos sem coordenada (fora de previstos e locados) entram na Planilha de Medição.
