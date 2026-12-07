@@ -1,2 +1,2 @@
-1.10.83
-Régua no editor (distância, azimute e total). Croqui de campo: aviso de desvio no rodapé (pode desligar), liga/desliga camadas, Estilo do croqui do A3 e folha A3 com o cabeçalho do Croqui A3.
+1.10.84
+Croqui de campo: pontos iguais ao Croqui A3 (anel do previsto + ponto do locado); linha só para desvio fora da tolerância.
