@@ -1,2 +1,2 @@
-1.10.92
-Furos locados: aceita também arquivo só com ID;LENGTH (locado na posição do previsto + metragem perfurada), além do arquivo com coordenadas.
+1.10.93
+Corrige erro "Cannot read properties of null (reading get)" no Croqui A3 (incDe) depois de aplicar os Dados do plano.
