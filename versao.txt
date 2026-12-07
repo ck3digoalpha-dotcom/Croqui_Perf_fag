@@ -1,2 +1,2 @@
-1.10.82
-Nome da liberação aceita sufixo (ex.: LIB0880_P2) sem juntar os números.
+1.10.83
+Régua no editor (distância, azimute e total). Croqui de campo: aviso de desvio no rodapé (pode desligar), liga/desliga camadas, Estilo do croqui do A3 e folha A3 com o cabeçalho do Croqui A3.
