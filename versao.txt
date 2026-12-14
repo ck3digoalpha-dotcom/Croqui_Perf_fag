@@ -1,2 +1,2 @@
-1.11.00
-Painel da liberação; conferência antes do PDF; Excel com tipo correto (pré-corte e inclinados); ligação com o IR Drill (trazer malha e mandar para a Aderência); terreno da Vista 3D pela placa de vídeo; caixas de pergunta próprias (corrige erro do azimute da vista).
+1.11.01
+Painel da liberação: salvar como imagem (PNG), PDF (A4 deitado) e imprimir.
