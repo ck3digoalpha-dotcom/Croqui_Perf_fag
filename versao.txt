@@ -1,2 +1,2 @@
-1.10.98
-Vista 3D: rotação livre em 360 graus (giro e inclinação, por cima e por baixo do terreno).
+1.10.99
+Vista 3D: terreno sólido por padrão (controle Terreno sobre os furos vai até 100; abaixo de 100 fica transparente).
