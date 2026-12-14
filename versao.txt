@@ -1,2 +1,2 @@
-1.10.96
-Vista 3D: gira em volta do ponto clicado (alvo laranja), com inércia; duplo clique centraliza; zoom no cursor.
+1.10.97
+Vista 3D: navegação igual à do IR Drill (girar em volta do centro, Shift/botão do meio/direito move, roda dá zoom), menu Vistas 3D (Topo, Fundo, Norte, Sul, Leste, Oeste, NE, NO, SE, SO, azimute) e indicador de giro/inclinação.
