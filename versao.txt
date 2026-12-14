@@ -1,2 +1,2 @@
-1.10.95
-Vista 3D: inclinação dos furos vem do arquivo de previstos (Angle/Azimuth); Planilha Base recalculada ao importar previstos; furos fora da Planilha Base usam a inclinação do arquivo.
+1.10.96
+Vista 3D: gira em volta do ponto clicado (alvo laranja), com inércia; duplo clique centraliza; zoom no cursor.
