@@ -1,2 +1,2 @@
-1.10.99
-Vista 3D: terreno sólido por padrão (controle Terreno sobre os furos vai até 100; abaixo de 100 fica transparente).
+1.11.00
+Painel da liberação; conferência antes do PDF; Excel com tipo correto (pré-corte e inclinados); ligação com o IR Drill (trazer malha e mandar para a Aderência); terreno da Vista 3D pela placa de vídeo; caixas de pergunta próprias (corrige erro do azimute da vista).
