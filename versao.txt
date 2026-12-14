@@ -1,2 +1,2 @@
-1.10.94
-Planilha de Medição: furo perfurado (com metragem) volta para a Planilha Base mesmo que tenha sido excluído dela; ao abrir a liberação a Planilha Base é sincronizada de novo.
+1.10.95
+Vista 3D: inclinação dos furos vem do arquivo de previstos (Angle/Azimuth); Planilha Base recalculada ao importar previstos; furos fora da Planilha Base usam a inclinação do arquivo.
