@@ -1,2 +1,2 @@
-1.11.01
-Painel da liberação: salvar como imagem (PNG), PDF (A4 deitado) e imprimir.
+1.11.02
+Croqui de campo: Best fit (melhor rotação na folha), rotação manual e seta do norte.
