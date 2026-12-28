@@ -1,2 +1,2 @@
-1.11.02
-Croqui de campo: Best fit (melhor rotação na folha), rotação manual e seta do norte.
+1.11.03
+Croqui esquemático (A3 P&B, igual ao modelo) com textos/setas de face livre editáveis.
