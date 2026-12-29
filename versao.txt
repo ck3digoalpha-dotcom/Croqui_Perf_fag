@@ -1,2 +1,2 @@
-1.11.05
-Interface nova (faixa de opções estilo Office, tema claro/escuro, ícones de linha) e seta do Norte sempre no croqui de campo.
+1.11.06
+Biblioteca: filtro por ano e mês (data do desmonte ou data em que foi salva).
