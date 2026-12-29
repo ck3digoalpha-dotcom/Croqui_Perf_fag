@@ -1,2 +1,2 @@
-1.11.04
-Andamento da perfuração (importa Hexagon/qualquer planilha), executado x planejado por operador, pizzas, mapa de desvios e ranking top 6 no Painel.
+1.11.05
+Interface nova (faixa de opções estilo Office, tema claro/escuro, ícones de linha) e seta do Norte sempre no croqui de campo.
