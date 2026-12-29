@@ -1,2 +1,2 @@
-1.11.03
-Croqui esquemático (A3 P&B, igual ao modelo) com textos/setas de face livre editáveis.
+1.11.04
+Andamento da perfuração (importa Hexagon/qualquer planilha), executado x planejado por operador, pizzas, mapa de desvios e ranking top 6 no Painel.
