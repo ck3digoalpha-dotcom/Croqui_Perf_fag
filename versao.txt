@@ -1,2 +1,2 @@
-1.11.09
-Andamento: desvio passa a comparar o executado com o previsto da biblioteca (opcao de usar o planejado do tablet)
+1.11.10
+Andamento: furo executado ligado ao previsto pela coordenada X,Y (corrige numero trocado no tablet)
