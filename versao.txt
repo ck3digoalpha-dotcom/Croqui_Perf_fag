@@ -1,2 +1,2 @@
-1.11.06
-Biblioteca: filtro por ano e mês (data do desmonte ou data em que foi salva).
+1.11.07
+Andamento: novos filtros (operador, turno, tipo, situacao, biblioteca, mina, material), ligacao com a biblioteca (faltantes, auxiliares, repasses)
