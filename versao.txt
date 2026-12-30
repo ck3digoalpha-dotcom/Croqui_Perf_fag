@@ -1,2 +1,2 @@
-1.11.08
-Andamento: corrige leitura de coordenadas com ponto de milhar (450.662.705) e usa a coluna ponto como numero do furo
+1.11.09
+Andamento: desvio passa a comparar o executado com o previsto da biblioteca (opcao de usar o planejado do tablet)
