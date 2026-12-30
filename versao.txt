@@ -1,2 +1,2 @@
-1.11.07
-Andamento: novos filtros (operador, turno, tipo, situacao, biblioteca, mina, material), ligacao com a biblioteca (faltantes, auxiliares, repasses)
+1.11.08
+Andamento: corrige leitura de coordenadas com ponto de milhar (450.662.705) e usa a coluna ponto como numero do furo
